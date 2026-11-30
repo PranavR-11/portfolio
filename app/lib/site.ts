@@ -51,9 +51,9 @@ export const headline = {
 
 /** Real numbers, pulled from the experience and project sections below. */
 export const stats = [
-  { value: "48h → 3h", label: "support resolution time, cut toward a 3 hour target" },
-  { value: "88.1%", label: "critical-event accuracy on flight log diagnosis" },
-  { value: "15", label: "dealership locations running the recommendation rollout" },
+  { value: "61% → 44%", label: "expert escalations on drone diagnostics, cut in three weeks" },
+  { value: "88.1%", label: "critical-event accuracy across 3,718 flights" },
+  { value: "6M+", label: "log records reconciled into evidence-cited crash reports" },
   { value: "2", label: "peer-reviewed IEEE publications" },
 ];
 
@@ -86,21 +86,15 @@ export const experience = [
     role: "Software Engineer, AI",
     period: "Mar 2026 to Present",
     kind: "Full-time",
-    summary:
-      "Agentic AI and ML pipelines for drone flight diagnostics.",
+    summary: "Agentic AI and ML pipelines for drone flight diagnostics.",
     points: [
-      "Cut support resolution time from 48 hours toward a 3 hour target. I embedded with the drone support agents to scope how they actually work, then shipped an AI diagnostic tool, now in daily use, that classifies incoming issues and serves the right one of 400+ verified repair documents.",
-      "Designed its retrieval and safety layer: semantic similarity, lexical scoring and domain-aware boosts fused into a single engine, with the LLM gated behind deterministic routing and schema-validated output that can never return a category outside the retrieved set, plus a knowledge-gap detector and an outcome feedback loop.",
-      "Built a three-layer agentic diagnostic system (Planner, Generator, Evaluator) that ingests ML pipeline output, retrieves similar historical RCA documents through FAISS, and generates grounded failure narratives. The Evaluator applies hard gates and confidence scoring before anything reaches an engineer.",
-      "Built an autonomous code agent with Bitbucket integration and RAG-based codebase retrieval that generates rule implementations with test coverage, opens pull requests with validated results, and routes complex changes to senior review through a structured escalation gate.",
-      "Trained a Transformer and XGBoost hybrid for flight log diagnosis: 88.1% critical-event accuracy across 3,700+ flights and 58K+ telemetry events, with a deterministic rule layer for high-confidence cases and XGBoost resolving the ambiguous ones.",
-      "Migrated the stack off Vertex AI onto the OpenAI API, and fixed rate limiting traced to a Promise.all pattern and an auto-firing endpoint using sequential queuing, a backend semaphore and 24 hour caching.",
+      "Cut expert escalations from 61% to 44% and saved roughly 30 expert hours in three weeks, by shipping an AI diagnostic platform with automated log triage that routes faults to 450+ repair guides through deterministic routing ahead of the LLM.",
+      "Built hallucination guards that schema-validate LLM output and reject diagnoses outside the retrieved candidates, shadow-tested on real queries.",
+      "Designed a guided-repair flow over 7,800+ extracted steps, with a feedback loop that flags knowledge-base gaps back to engineering.",
+      "Built an LLM root-cause analysis system that reconciles 6M+ log records across three systems into evidence-cited crash reports, with an eval harness benchmarking against engineer analyses for unsupported claims and missing facts.",
+      "Built a Transformer and XGBoost hybrid classifying 58,479 MAVLink telemetry events across 3,718 flights into 40+ fault categories at 88.1% critical-event accuracy.",
     ],
     stack: ["Python", "FastAPI", "OpenAI API", "LangGraph", "FAISS", "AWS"],
-    repo: {
-      href: "https://github.com/PranavR-11/ga-cc_helper",
-      label: "ga-cc_helper",
-    },
   },
   {
     company: "Forfend Cybernatics",
