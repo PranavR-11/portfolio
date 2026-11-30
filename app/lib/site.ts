@@ -383,6 +383,12 @@ export const publications = [
 
 export const certifications = [
   {
+    title: "Microsoft Certified: Power BI Data Analyst Associate",
+    issuer: "Microsoft",
+    year: "2026",
+    href: "https://learn.microsoft.com/api/credentials/share/en-us/PranavRebala-7159/E6A6F5C1FDB018F4?sharingId=5768714DE60B003B",
+  },
+  {
     title: "Linux Kernel Development",
     issuer: "The Linux Foundation",
     year: "2022",

@@ -53,14 +53,9 @@ export default function Research() {
         <div>
           <h3 className="eyebrow">Certifications</h3>
           <ul className="mt-5 space-y-3">
-            {certifications.map((cert, i) => (
-              <Reveal as="li" key={cert.href} delay={i * 70}>
-                <a
-                  href={cert.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="surface surface-hover group flex items-start justify-between gap-4 p-5"
-                >
+            {certifications.map((cert, i) => {
+              const body = (
+                <>
                   <div>
                     <h4 className="text-pretty text-sm font-medium leading-snug transition-colors group-hover:text-signal-300">
                       {cert.title}
@@ -69,15 +64,38 @@ export default function Research() {
                       {cert.issuer} · {cert.year}
                     </p>
                   </div>
-                  <span
-                    aria-hidden
-                    className="flex-none text-fg-faint transition-colors group-hover:text-signal-400"
-                  >
-                    ↗
-                  </span>
-                </a>
-              </Reveal>
-            ))}
+
+                  {/* Only linked certificates get the affordance. */}
+                  {"href" in cert && cert.href && (
+                    <span
+                      aria-hidden
+                      className="flex-none text-fg-faint transition-colors group-hover:text-signal-400"
+                    >
+                      ↗
+                    </span>
+                  )}
+                </>
+              );
+
+              return (
+                <Reveal as="li" key={cert.title} delay={i * 70}>
+                  {"href" in cert && cert.href ? (
+                    <a
+                      href={cert.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="surface surface-hover group flex items-start justify-between gap-4 p-5"
+                    >
+                      {body}
+                    </a>
+                  ) : (
+                    <div className="surface group flex items-start justify-between gap-4 p-5">
+                      {body}
+                    </div>
+                  )}
+                </Reveal>
+              );
+            })}
           </ul>
         </div>
       </div>
