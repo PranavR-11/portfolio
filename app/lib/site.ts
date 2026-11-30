@@ -21,7 +21,7 @@ export const profile = {
   email: "navrebala@gmail.com",
   github: "https://github.com/PranavR-11",
   linkedin: "https://www.linkedin.com/in/pranavrebala/",
-  resume: asset("/Pranav_Resume.pdf"),
+  resume: asset("/Pranav_Rebala_Resume.pdf"),
   /**
    * Portrait for the hero. The component hides it if the file is missing, so
    * this path can be live before the image lands: drop a headshot at
