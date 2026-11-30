@@ -15,7 +15,7 @@ export default function Experience() {
           things
         </>
       }
-      lede="Four roles across automotive tech, enterprise consulting and industrial IoT. Most of it spent getting models out of notebooks and into something people use daily."
+      lede="Drone autonomy, automotive tech, enterprise consulting and industrial IoT. Most of it spent getting models out of notebooks and into something people use daily."
     >
       <ol className="relative">
         {/* Timeline spine */}

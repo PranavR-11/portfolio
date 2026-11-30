@@ -60,7 +60,7 @@ export const stats = [
 export const about = {
   paragraphs: [
     "I build AI systems that get from messy data to production, and I sit at the seam most teams struggle to staff: an engineer who can also read the business. That is the forward deployed job. I embed with whoever owns the problem, scope what they actually need, ship the production system, and own adoption and the outcome.",
-    "Right now that means agentic AI and ML pipelines for drone flight diagnostics at General Aeronautics: fault classification, automated RCA generation, and autonomous code agents that write and validate their own pull requests. Before that, at Forfend Cybernatics, I put RAG chatbots, recommendation engines and LangGraph workflows into 15 US auto dealership locations and owned the rollout end to end.",
+    "Right now that means agentic AI and ML pipelines for drone flight diagnostics at General Aeronautics: fault classification, automated root-cause analysis, and retrieval with hallucination guards that keep answers inside the evidence. Before that, at Forfend Cybernatics, I put RAG chatbots, recommendation engines and LangGraph workflows into 15 US auto dealership locations and owned the rollout end to end.",
     "MS in Business Analytics from Babson, BS in Computer Science from PES University, and two IEEE publications. Outside of work I draw, follow far too much football, and speak English, Hindi, Telugu and Kannada.",
   ],
 };
@@ -99,7 +99,7 @@ export const experience = [
   {
     company: "Forfend Cybernatics",
     role: "Machine Learning Engineer",
-    period: "Jun 2025 to Mar 2026",
+    period: "Mar 2024 to Jul 2025",
     kind: "Remote",
     summary:
       "Owned the rollout of recommendation and retrieval systems into 15 US auto dealership locations.",
